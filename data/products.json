@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Chickpea & Sweet Potato",
+    "price": 499,
+    "image": "../images/dogfood1.png",
+    "weight": "2 Kg"
+  },
+  {
+    "id": 2,
+    "name": "Cuddle Adult Dog Wet Food",
+    "price": 399,
+    "image": "../images/dogfood2.png",
+    "weight": "100gm"
+  },
+  {
+    "id": 3,
+    "name": "Kennel Kitchen Chicken Recipe",
+    "price": 199,
+    "image": "../images/dogfood3.png",
+    "weight": "2 Kg"
+  }
+]

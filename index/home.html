@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>PetPalooza Home page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="../style/home.css">
+</head>
+
+<body>
+
+    <!-- ================= TOP BAR ================= -->
+    <div class="top-bar py-2">
+        <div class="container d-flex justify-content-between">
+            <div>
+                <i class="bi bi-telephone"></i> +91-1234567890
+                &nbsp;&nbsp;
+                <i class="bi bi-envelope"></i> support@petpalooza.com
+            </div>
+            <div>
+                <!-- Right side optional -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MAIN NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg main-navbar py-2">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand d-flex flex-column align-items-center text-white fw-bold" href="#">
+                <img src="../images/footlogo.png" alt="PetPalooza Logo" width="45" class="mb-0">
+                <span style="font-size:15px; font-style: italic;">PetPalooza</span>
+            </a>
+
+
+            <!-- Search -->
+            <form class="d-none d-lg-flex mx-auto" style="width: 40%;">
+                <div class="input-group">
+                    <span class="input-group-text bg-white border-0 search-box">
+                        <i class="bi bi-search"></i>
+                    </span>
+                    <input type="text" class="form-control border-0 search-box" placeholder="Search for products">
+                </div>
+            </form>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu Items -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="login.html">
+                            <i class="bi bi-person"></i> Log In
+                        </a>
+                    </li>
+                    <li class="nav-item position-relative">
+                        <a class="nav-link text-white" href="cart.html">
+                            <i class="bi bi-cart"></i> Cart
+                            <span id="cartCount"
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning text-dark"
+                                style="display:none;">
+                            </span>
+
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- ================= CATEGORY SECTION ================= -->
+    <div class="category-bar py-3">
+        <div class="container d-flex justify-content-center gap-4 flex-wrap">
+
+            <!-- ================= DOG ================= -->
+            <div class="dropdown">
+                <!-- Dog Link -->
+                <a class="text-white fw-semibold text-decoration-none me-1" href="dog.html">
+                    Dog
+                </a>
+
+                <!-- Dropdown Toggle Button -->
+                <a class="dropdown-toggle text-white text-decoration-none" href="#" role="button"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                </a>
+
+                <div class="dropdown-menu p-5 shadow-lg border-0" style="width:900px;">
+                    <div class="row">
+
+                        <div class="col-md-2">
+                            <h6 class="fw-bold">Dry & Wet foods</h6>
+                            <ul class="list-unstyled">
+                                <li><a class="dropdown-item text-dark" href="#">Dry Dog</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Wet Dog</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Veg Dog</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Grain Free</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Human Grade</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Puppy Food</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-md-2">
+                            <h6 class="fw-bold">Clothing</h6>
+                            <ul class="list-unstyled">
+                                <li><a class="dropdown-item text-dark" href="#">T-shirts</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Sweaters</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">RainCoats</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Jackets</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Socks</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Shoes</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-md-2">
+                            <h6 class="fw-bold">Dog Toys</h6>
+                            <ul class="list-unstyled">
+                                <li><a class="dropdown-item text-dark" href="#">Chew Toys</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Rope</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Balls</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Plush</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Interactive</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Squeaky</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-md-3">
+                            <h6 class="fw-bold">Health Care</h6>
+                            <ul class="list-unstyled">
+                                <li><a class="dropdown-item text-dark" href="#"></a>Skin Care</li>
+                                <li><a class="dropdown-item text-dark" href="#"></a>Eye Care</li>
+                                <li><a class="dropdown-item text-dark" href="#"></a>Ear Care</li>
+                                <li><a class="dropdown-item text-dark" href="#"></a>Dental Care</li>
+                                <li><a class="dropdown-item text-dark" href="#"></a>Digestion and Immunity</li>
+                                <li><a class="dropdown-item text-dark" href="#"></a>Hip and Joint Care</li>
+                            </ul>
+                        </div>
+
+                        <div class="col-md-3">
+                            <h6 class="fw-bold">Dog Beds&Mats</h6>
+                            <ul class="list-unstyled">
+                                <li><a class="dropdown-item text-dark" href="#">Beds</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Cushions</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Blankets</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Tents</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Furniture</a></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= CAT ================= -->
+            <div class="dropdown">
+                <!-- Cat Link -->
+                <a class="text-white fw-semibold text-decoration-none me-1" href="cat.html">
+                    Cat
+                </a>
+
+                <!-- Dropdown Toggle Button -->
+                <a class="dropdown-toggle text-white text-decoration-none" href="#" role="button"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                </a>
+
+                <div class="dropdown-menu p-4 shadow-lg border-0" style="width:900px;">
+                    <div class="row">
+
+                        <div class="col-md-3">
+                            <h6 class="fw-bold">Dry & Wet Foods</h6>
+                            <ul class="list-unstyled">
+                                <li><a class="dropdown-item text-dark" href="#">Kitten Food</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Canned Food</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Dry Food</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Gravy Food</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Grain Free Food</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-md-3">
+                            <h6 class="fw-bold">Creamy & Natural Treats</h6>
+                            <ul class="list-unstyled">
+                                <li><a class="dropdown-item text-dark" href="#">Creamy Treats</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Natural Treats</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-md-2">
+                            <h6 class="fw-bold">Grooming</h6>
+                            <ul class="list-unstyled">
+                                <li><a class="dropdown-item text-dark" href="#">Brush</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Shampoo</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Nail Care</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Trimmers</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Bathing Supplie</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-md-2">
+                            <h6 class="fw-bold">Cleaning & Odar control</h6>
+                            <ul class="list-unstyled">
+                                <li><a class="dropdown-item text-dark" href="#">Wipes and Stain</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Deodorizers</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Diapers</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Lint Rollers</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-md-2">
+                            <h6 class="fw-bold">Cat Toys</h6>
+                            <ul class="list-unstyled">
+                                <li><a class="dropdown-item text-dark" href="#">Interactive</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Catnip</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Plush</a></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <!-- ================= PET SERVICE ================= -->
+            <div class="dropdown">
+                <!-- Small Pets Link -->
+                <a class="text-white fw-semibold text-decoration-none me-1" href="pets.html">
+                    Small Pets
+                </a>
+
+                <!-- Dropdown Toggle Button -->
+                <a class="dropdown-toggle text-white text-decoration-none" href="#" role="button"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                </a>
+
+                <div class="dropdown-menu p-4 shadow-lg border-0" style="width:250px;">
+                    <div class="row">
+
+                        <div class="col-md-6">
+                            <h6 class="fw-bold">Pet Service</h6>
+                            <ul class="list-unstyled">
+                                <li><a class="dropdown-item text-dark" href="#">Hamsters</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Guinea Pigs</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Rabbits</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Rats</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Fish</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ================= PET SERVICE ================= -->
+            <div class="dropdown">
+                <!-- Pet Service Link -->
+                <a class="text-white fw-semibold text-decoration-none me-1" href="petservice.html">
+                    Pet Service
+                </a>
+
+                <!-- Dropdown Toggle Button -->
+                <a class="dropdown-toggle text-white text-decoration-none" href="#" role="button"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                </a>
+
+                <div class="dropdown-menu p-4 shadow-lg border-0" style="width:450px;">
+                    <div class="row">
+
+                        <div class="col-md-6">
+                            <h6 class="fw-bold">Pet Service</h6>
+                            <ul class="list-unstyled">
+                                <li><a class="dropdown-item text-dark" href="#">Grooming</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Training</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Pet Hostel</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Doggie Camb</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Veterinary Care</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-md-6">
+                            <h6 class="fw-bold">Adoption</h6>
+                            <ul class="list-unstyled">
+                                <li><a class="dropdown-item text-dark" href="#">Pet Adoption</a></li>
+                                <li><a class="dropdown-item text-dark" href="#">Petpalooza Charities</a></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <!-- ================= SHOP BY BRAND ================= -->
+            <div class="dropdown">
+                <a class="dropdown-toggle text-white fw-semibold text-decoration-none" href="#"
+                    data-bs-toggle="dropdown">
+                    Shop by Brand
+                </a>
+
+                <div class="dropdown-menu p-5 shadow-lg border-0" style="width:800px;">
+                    <div class="row text-center">
+
+                        <!-- Row 1 -->
+                        <div class="col-2 mb-3">
+                            <img src="../images/brand1.png" class="img-fluid" alt="brand1">
+                        </div>
+                        <div class="col-2 mb-3">
+                            <img src="../images/brand2.png" class="img-fluid" alt="brand2">
+                        </div>
+                        <div class="col-2 mb-3">
+                            <img src="../images/brand3.png" class="img-fluid" alt="brand3">
+                        </div>
+                        <div class="col-2 mb-3">
+                            <img src="../images/brand4.png" class="img-fluid" alt="brand4">
+                        </div>
+                        <div class="col-2 mb-3">
+                            <img src="../images/brand5.png" class="img-fluid" alt="brand5">
+                        </div>
+                        <div class="col-2 mb-3">
+                            <img src="../images/brand6.png" class="img-fluid" alt="brand6">
+                        </div>
+
+                        <!-- Row 2 -->
+                        <div class="col-2">
+                            <img src="../images/brand7.png" class="img-fluid" alt="brand7">
+                        </div>
+                        <div class="col-2">
+                            <img src="../images/brand8.png" class="img-fluid" alt="brand8">
+                        </div>
+                        <div class="col-2">
+                            <img src="../images/brand9.png" class="img-fluid" alt="brand9">
+                        </div>
+                        <div class="col-2">
+                            <img src="../images/brand10.png" class="img-fluid" alt="brand10">
+                        </div>
+                        <div class="col-2">
+                            <img src="../images/brand11.png" class="img-fluid" alt="brand11">
+                        </div>
+                        <div class="col-2">
+                            <img src="../images/brand12.png" class="img-fluid" alt="brand12">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <a href="#">Shop by Breed <i class="bi bi-chevron-down"></i></a>
+            <a href="consultvet.html">Consult a Vet</a>
+
+        </div>
+    </div>
+
+    <div class="container-fluid mt-1">
+
+        <div id="petCarousel" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#petCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#petCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#petCarousel" data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <!-- ================= Slide 1 ================= -->
+                <div class="carousel-item active">
+                    <div class="row align-items-center" style="background:#83ef83; border-radius:20px;">
+
+                        <div class="col-md-6 text-center">
+
+                            <h2 style="font-weight:bold;">Only @ ₹399</h2>
+
+                            <p style="font-size:18px;">
+                                Premium Stylish Bandanas for Your Dog
+                            </p>
+
+                            <h4 style="color:#0d6efd;">
+                                Save ₹100 Today!
+                            </h4>
+
+                            <!-- Small Images Section -->
+                            <div class="d-flex justify-content-center gap-3 my-3">
+                                <img src="../images/tieimg1.png"
+                                    style="width:80px; height:80px; object-fit:cover; border-radius:10px;">
+
+                                <img src="../images//tieimg2.png"
+                                    style="width:80px; height:80px; object-fit:cover; border-radius:10px;">
+                            </div>
+                            <button class="btn btn-outline-primary px-4 py-2 mt-2"
+                                style="border-radius:30px; font-weight:bold;">
+                                Shop Now
+                            </button>
+
+                        </div>
+
+                        <div class="col-md-6 text-center">
+                            <img src="../images/homedog1.png" class="img-fluid" style="max-height:400px;">
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ================= Slide 2 ================= -->
+                <div class="carousel-item">
+                    <div class="row align-items-center position-relative"
+                        style="background:#83ef83; border-radius:20px; padding:10px;">
+
+                        <!-- Left Image -->
+                        <div class="col-md-6 text-center">
+                            <img src="../images/homedog2.png" class="img-fluid" style="max-height:350px;">
+                        </div>
+
+                        <!-- Right Content -->
+                        <div class="col-md-6 text-center text-md-start">
+
+                            <h2 style="font-weight:bold;">
+                                Upto 40% Discount on all products
+                            </h2>
+
+                            <p style="font-size:19px;">
+                                No Artificial Food <br>
+                                No Toxic Toys
+                            </p>
+
+                            <!-- Feature Badges -->
+                            <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-md-start">
+                                <span class="badge bg-success"
+                                    style="padding:8px 15px; font-size:14px; border-radius:20px;">
+                                    100% Natural
+                                </span>
+
+                                <span class="badge bg-warning text-dark"
+                                    style="padding:8px 15px; font-size:14px; border-radius:20px;">
+                                    Safe & Tested
+                                </span>
+
+                                <span class="badge bg-info text-dark"
+                                    style="padding:8px 15px; font-size:14px; border-radius:20px;">
+                                    Free Delivery
+                                </span>
+                            </div>
+
+                            <!-- Button -->
+                            <button class="btn btn-outline-primary px-4 py-2 mt-3"
+                                style="border-radius:30px; font-weight:bold;">
+                                Shop Now
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ================= Slide 3 ================= -->
+                <div class="carousel-item">
+                    <div class="row align-items-center position-relative"
+                        style="background:#83ef83; border-radius:20px; padding:20px; overflow:hidden;">
+
+                        <!-- Left Image -->
+                        <div class="col-md-6 text-center">
+                            <img src="../images/homedog3.png" class="img-fluid" style="max-height:400px;">
+                        </div>
+
+                        <!-- Right Content -->
+                        <div class="col-md-6 text-center text-md-start">
+                            <!-- 🌥 Animated Clouds -->
+                            <div style="position:absolute; top:10px; right:80px; font-size:40px;" class="cloud-animate">
+                                ☁️⛅
+                            </div>
+
+                            <div style="position:absolute; top:40px; right:20px; font-size:35px;" class="cloud-animate">
+                                ☁️⛅
+                            </div>
+
+                            <h2 style="font-weight:bold;">Monsoon Edition</h2>
+
+                            <p style="font-size:18px;">
+                                100% Waterproof Rain Jacket for Dogs
+                            </p>
+
+                            <!-- Umbrella Image -->
+                            <div class="my-3">
+                                <img src="../images/umbrella.png" style="width:80px;">
+                            </div>
+
+                            <!-- Button -->
+                            <button class="btn btn-outline-primary px-4 py-2"
+                                style="border-radius:30px; font-weight:bold;">
+                                Shop Now
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#petCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#petCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </div>
+
+    <div class="container my-5">
+
+        <!-- Heading -->
+        <h2 class="mb-4 fw-bold text-center">Shop By Pet</h2>
+
+        <div class="row g-4">
+
+            <div class="col-6 col-md-4 col-lg-2-4">
+                <div class="pet-item" style="background-image:url('../images/pet1.png');"></div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2-4">
+                <div class="pet-item" style="background-image:url('../images/pet2.png');"></div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2-4">
+                <div class="pet-item" style="background-image:url('../images/pet3.png');"></div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2-4">
+                <div class="pet-item" style="background-image:url('../images/pet4.png');"></div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2-4">
+                <div class="pet-item" style="background-image:url('../images/pet5.png');"></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="container my-5">
+        <h2 class="text-center mb-5 fw-bold">Top Rated Calming Products</h2>
+
+        <div class="row align-items-start">
+
+            <!-- LEFT SIDE IMAGE -->
+            <div class="col-lg-4 mb-4">
+                <div class="left-banner">
+                    <img src="../images/dogcat.png" class="img-fluid rounded" alt="Stress Free">
+                    <h4 class="mt-3 fw-bold">Stress-Free Summer</h4>
+                    <p>Keep your pup calm along all season</p>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE CAROUSEL -->
+            <div class="col-lg-8">
+
+                <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                    <div class="carousel-inner">
+
+                        <!-- ================= FIRST SLIDE ================= -->
+                        <div class="carousel-item active">
+                            <div class="row g-4">
+
+                                <!-- CARD 1 -->
+                                <div class="col-md-6 col-lg-3">
+                                    <div class="card h-100 shadow-sm">
+                                        <img src="../images/product1.png" class="card-img-top p-4" alt="">
+                                        <div class="card-body">
+                                            <h6>Native Pet Calm Chews for Dogs</h6>
+                                            <div class="text-warning fs-5">★★★★★</div>
+                                            <p class="fw-bold mb-0">₹ 299</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CARD 2 -->
+                                <div class="col-md-6 col-lg-3">
+                                    <div class="card h-100 shadow-sm">
+                                        <img src="../images/product2.png" class="card-img-top p-4" alt="">
+                                        <div class="card-body">
+                                            <h6>Zesty Paws Advanced Calming Bites</h6>
+                                            <div class="text-warning fs-5">★★★★☆</div>
+                                            <p class="fw-bold mb-0">₹ 309</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CARD 3 -->
+                                <div class="col-md-6 col-lg-3">
+                                    <div class="card h-100 shadow-sm">
+                                        <img src="../images/product3.png" class="card-img-top p-4" alt="">
+                                        <div class="card-body">
+                                            <h6>VetIQ Calming - 60 Count</h6>
+                                            <div class="text-warning fs-5">★★★★★</div>
+                                            <p class="fw-bold mb-0">₹ 459</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CARD 4 -->
+                                <div class="col-md-6 col-lg-3">
+                                    <div class="card h-100 shadow-sm">
+                                        <img src="../images/product4.png" class="card-img-top p-4" alt="">
+                                        <div class="card-body">
+                                            <h6>Pet Honesty Hemp Calming Chews</h6>
+                                            <div class="text-warning fs-5">★★★★☆</div>
+                                            <p class="fw-bold mb-0">₹ 599</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                        <!-- ================= SECOND SLIDE ================= -->
+                        <div class="carousel-item">
+                            <div class="row g-4">
+
+                                <!-- CARD 5 -->
+                                <div class="col-md-6 col-lg-3">
+                                    <div class="card h-100 shadow-sm">
+                                        <img src="../images/product5.png" class="card-img-top p-4" alt="">
+                                        <div class="card-body">
+                                            <h6>Calming Aid Soft Chews</h6>
+                                            <div class="text-warning fs-5">★★★★★</div>
+                                            <p class="fw-bold mb-0">₹ 349</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CARD 6 -->
+                                <div class="col-md-6 col-lg-3">
+                                    <div class="card h-100 shadow-sm">
+                                        <img src="../images/product6.png" class="card-img-top p-4" alt="">
+                                        <div class="card-body">
+                                            <h6>Relax & Calm Bites</h6>
+                                            <div class="text-warning fs-5">★★★★☆</div>
+                                            <p class="fw-bold mb-0">₹ 399</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CARD 7 -->
+                                <div class="col-md-6 col-lg-3">
+                                    <div class="card h-100 shadow-sm">
+                                        <img src="../images/product7.png" class="card-img-top p-4" alt="">
+                                        <div class="card-body">
+                                            <h6>Premium Anxiety Relief</h6>
+                                            <div class="text-warning fs-5">★★★★★</div>
+                                            <p class="fw-bold mb-0">₹ 429</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CARD 8 -->
+                                <div class="col-md-6 col-lg-3">
+                                    <div class="card h-100 shadow-sm">
+                                        <img src="../images/product8.png" class="card-img-top p-4" alt="">
+                                        <div class="card-body">
+                                            <h6>Natural Hemp Calming Support</h6>
+                                            <div class="text-warning fs-5">★★★★☆</div>
+                                            <p class="fw-bold mb-0">₹ 499</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#productCarousel"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <div class="container my-5 rounded-5">
+        <div class="row align-items-stretch rounded overflow-hidden">
+
+            <!-- LEFT SIDE -->
+            <div class="col-md-6 d-flex">
+                <div class="text-white p-5 w-100 h-100 d-flex flex-column justify-content-center"
+                    style="background-color:#2d52b2;">
+                    <h2 class="fw-bold mb-4">Store-Door savings with Autoship</h2>
+                    <p class="mb-4">
+                        Save 35% on first order plus stack limited-time deals on top
+                        Autoship-items, see terms
+                    </p>
+                    <a href="#" class="btn btn-light fw-bold px-4 align-self-start">
+                        Shop Now
+                    </a>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="col-md-6 d-flex position-relative">
+                <div
+                    class="bg-light w-100 h-100 d-flex justify-content-center align-items-center position-relative p-4">
+
+                    <!-- Discount Badge -->
+                    <span class="badge bg-danger position-absolute top-0 start-0 m-3">
+                        Save 35%
+                    </span>
+
+                    <!-- Image -->
+                    <img src="../images/dcbanner.png" class="img-fluid" alt="Pet Product">
+
+                    <!-- Cross Angle Shape -->
+                    <div class="position-absolute top-0 end-0 bg-primary opacity-25"
+                        style="width:120px; height:120px; clip-path: polygon(100% 0, 0 0, 100% 100%);">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-4">
+        <div class="row align-items-center rounded p-4" style="background:#83ef83;">
+
+            <!-- Column 1 : Text -->
+            <div class="col-md-6">
+                <h5 class="fw-bold mb-1">Buy 1 blue wilderness dry dog food, 13-28lbs,
+                    get 2 free wild cut Toppers*
+                </h5>
+            </div>
+
+            <!-- Column 2 : Small Image -->
+            <div class="col-md-3 text-center">
+                <img src="../images/product8.png" class="img-fluid" style="max-height:80px;" alt="Pet Product">
+            </div>
+
+            <!-- Column 3 : Button -->
+            <div class="col-md-3 text-md-end text-center mt-3 mt-md-0">
+                <a href="#" class="btn btn-primary px-4 fw-bold rounded-4 border-2 border-dark">
+                    Shop Now
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container py-5">
+        <h1 class="text-center mb-2">Pet Services</h1>
+        <p class="text-center mb-5">Treats Rewards members earn points on every service</p>
+
+        <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card h-100 rounded-4">
+                    <img src="../images/service1.png" class="card-img-top" alt="Grooming">
+                    <div class="card-body text-center">
+                        <h5 class="card-title bg-primary text-white py-2 rounded">Grooming</h5>
+                        <p class="card-text mt-2">Summer Salon Special<br>Bandana, toy & more plus 2X points</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card h-100 rounded-4">
+                    <img src="../images/service2.png" class="card-img-top" alt="Training">
+                    <div class="card-body text-center">
+                        <h5 class="card-title bg-primary text-white py-2 rounded">Training</h5>
+                        <p class="card-text mt-2">Any 6-wk. Training Class<br>ONLY $129 (that's $21.50 a week)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card h-100 rounded-4">
+                    <img src="../images/service3.png" class="card-img-top" alt="Petshotel">
+                    <div class="card-body text-center">
+                        <h5 class="card-title bg-primary text-white py-2 rounded">Petshotel</h5>
+                        <p class="card-text mt-2">Stay 4 nights<br>get the 5th night FREE</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card h-100 rounded-4">
+                    <img src="../images/service4.png" class="card-img-top" alt="Diggy day camp">
+                    <div class="card-body text-center">
+                        <h5 class="card-title bg-primary text-white py-2 rounded">Diggy day camp</h5>
+                        <p class="card-text mt-2">New Camper Special<br>SAVE 50% on 1st day of play</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- PetPalooza Links -->
+
+                <div class="col-12 col-md-6 col-lg-2 mb-3">
+                    <!-- Logo + Brand Name -->
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="../images/footlogo.png" alt="PetPalooza Logo" width="45" class="me-2">
+                        <span style="font-size:15px; font-style: italic; font-weight: bold;">PetPalooza</span>
+                    </div>
+
+                    <!-- Links -->
+                    <h5 class="fw-bold">PetPalooza</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Categories -->
+                <div class="col-12 col-md-6 col-lg-2">
+                    <h5 class="fw-bold">Categories</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Dog</a></li>
+                        <li><a href="#">Cat</a></li>
+                        <li><a href="#">Fish</a></li>
+                        <li><a href="#">Rats</a></li>
+                        <li><a href="#">Rabbits</a></li>
+                        <li><a href="#">Hamsters</a></li>
+                        <li><a href="#">Guinea pigs</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div class="col-12 col-md-6 col-lg-2">
+                    <h5 class="fw-bold">Support</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Privacy policy</a></li>
+                        <li><a href="#">Refund & returns policy</a></li>
+                        <li><a href="#">Shipping policy</a></li>
+                        <li><a href="#">Terms & conditions</a></li>
+                    </ul>
+                </div>
+
+                <!-- Follow & Contact -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h5 class="fw-bold">Follow</h5>
+                    <div class="social-icons mb-3">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                        <a href="#"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                    <h5 class="fw-bold">Get in Touch</h5>
+                    <p class="mb-0">Call: +91-1234567890</p>
+                    <p>Email: support@petpalooza.com</p>
+                </div>
+
+                <!-- Subscribe -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h5 class="fw-bold">For Subscribe,</h5>
+                    <form class="d-flex flex-column">
+                        <input type="email" class="form-control mb-2 subscribe-input" placeholder="Email">
+                        <button type="submit" class="btn btn-light text-primary">Subscribe Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="../script/home.js"></script>
+
+</body>
+
+</html>
