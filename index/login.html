@@ -49,7 +49,7 @@
                     <span class="input-group-text bg-white border-0 search-box">
                         <i class="bi bi-search"></i>
                     </span>
-                    <input type="text" class="form-control border-0 search-box" placeholder="Search for products">
+                    <input type="text" id="navbarSearch" class="form-control border-0 search-box" placeholder="Search for products">
                 </div>
             </form>
 
@@ -552,10 +552,20 @@
 
                 <!-- Subscribe -->
                 <div class="col-12 col-md-6 col-lg-3">
-                    <h5 class="fw-bold">For Subscribe,</h5>
-                    <form class="d-flex flex-column">
-                        <input type="email" class="form-control mb-2 subscribe-input" placeholder="Email">
-                        <button type="submit" class="btn btn-light text-primary">Subscribe Now</button>
+                    <h5 class="fw-bold">Subscribe</h5>
+
+                    <form id="subscribeForm" class="d-flex flex-column">
+                        <input type="email" id="subscribeEmail" class="form-control mb-2" placeholder="Enter your email"
+                            required>
+
+                        <button type="submit" class="btn btn-light text-primary">
+                            Subscribe Now
+                        </button>
+
+                        <!-- Success Message -->
+                        <small id="subscribeMessage" class="text-dark p-2 rounded-4 bg-success-subtle mt-2 d-none">
+                            🎉 Successfully Subscribed!
+                        </small>
                     </form>
                 </div>
             </div>

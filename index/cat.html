@@ -49,7 +49,8 @@
                     <span class="input-group-text bg-white border-0 search-box">
                         <i class="bi bi-search"></i>
                     </span>
-                    <input type="text" class="form-control border-0 search-box" placeholder="Search for products">
+                    <input type="text" id="navbarSearch" class="form-control border-0 search-box"
+                        placeholder="Search for products">
                 </div>
             </form>
 
@@ -506,13 +507,14 @@
                     <i class="bi bi-sort-down"></i> Sort by
                 </button>
                 <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="#">✔ Best sellers</a></li>
-                    <li><a class="dropdown-item" href="#">Relevance</a></li>
-                    <li><a class="dropdown-item" href="#">Price: Low - High</a></li>
-                    <li><a class="dropdown-item" href="#">Price: High - Low</a></li>
-                    <li><a class="dropdown-item" href="#">New Arrivals</a></li>
-                    <li><a class="dropdown-item" href="#">Top Rated</a></li>
+                    <li><a class="dropdown-item sort-option" data-sort="best">✔ Best sellers</a></li>
+                    <li><a class="dropdown-item sort-option" data-sort="relevance">Relevance</a></li>
+                    <li><a class="dropdown-item sort-option" data-sort="low-high">Price: Low - High</a></li>
+                    <li><a class="dropdown-item sort-option" data-sort="high-low">Price: High - Low</a></li>
+                    <li><a class="dropdown-item sort-option" data-sort="new">New Arrivals</a></li>
+                    <li><a class="dropdown-item sort-option" data-sort="top-rated">Top Rated</a></li>
                 </ul>
+
             </div>
 
         </div>
@@ -557,13 +559,13 @@
 
             <!-- RIGHT COLUMN - 9 Product Cards -->
             <div class="col-lg-9">
-                <div class="row g-4 mb-3">
+                <div class="row g-4 mb-3" id="productContainer">
                     <!-- CARD START -->
                     <div class="col-md-4">
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/product7.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6 class="card-title">Catit Freeze-Liver and Chicken</h6>
+                                <h6 class="card-title product-title">Catit Freeze-Liver and Chicken</h6>
 
                                 <div class="rating mb-2">
                                     <i class="bi bi-star-fill"></i>
@@ -586,7 +588,7 @@
                         <div class="card product-card h-100 shadow-sm"><img src="../images/catfood1.png"
                                 class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Nutrience Grain Free Subzero</h6>
+                                <h6 class="card-title product-title">Nutrience Grain Free Subzero</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span
@@ -601,7 +603,7 @@
                         <div class="card product-card h-100 shadow-sm"><img src="../images/catfood2.png"
                                 class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Cat Combo Treat, Play&Pamper</h6>
+                                <h6 class="card-title product-title">Cat Combo Treat, Play&Pamper</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star"></i><i class="bi bi-star"></i> <span
@@ -612,13 +614,13 @@
                         </div>
                     </div>
                 </div>
-                <div class="row g-4 mb-3">
+                <div class="row g-4 mb-3" id="productContainer">
                     <!-- CARD START -->
                     <div class="col-md-4">
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/catfood3.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6 class="card-title">Gravy Meal Kitten Wet Food</h6>
+                                <h6 class="card-title product-title">Gravy Meal Kitten Wet Food</h6>
 
                                 <div class="rating mb-2">
                                     <i class="bi bi-star-fill"></i>
@@ -641,7 +643,7 @@
                         <div class="card product-card h-100 shadow-sm"><img src="../images/catfood4.png"
                                 class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Sheba Maguro & Bream Wet</h6>
+                                <h6 class="card-title product-title">Sheba Maguro & Bream Wet</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span
@@ -656,7 +658,7 @@
                         <div class="card product-card h-100 shadow-sm"><img src="../images/catfood5.png"
                                 class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Catit Pixi Fountain, Mint Green</h6>
+                                <h6 class="card-title product-title">Catit Pixi Fountain, Mint Green</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star"></i><i class="bi bi-star"></i> <span
@@ -667,13 +669,13 @@
                         </div>
                     </div>
                 </div>
-                <div class="row g-4">
+                <div class="row g-4" id="productContainer">
                     <!-- CARD START -->
                     <div class="col-md-4">
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/catfood6.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6 class="card-title">Catit Groovy Fish Contain 2bags</h6>
+                                <h6 class="card-title product-title">Catit Groovy Fish Contain 2bags</h6>
 
                                 <div class="rating mb-2">
                                     <i class="bi bi-star-fill"></i>
@@ -696,7 +698,7 @@
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/catfood7.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Me-O Delite CatFood Cheese In Gravy</h6>
+                                <h6 class="card-title product-title">Me-O Delite CatFood Cheese In Gravy</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span
@@ -711,7 +713,7 @@
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/catfood8.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Royal Canin Kitten Gravy Wet Food</h6>
+                                <h6 class="card-title product-title">Royal Canin Kitten Gravy Wet Food</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star"></i><i class="bi bi-star"></i> <span
@@ -734,16 +736,16 @@
 
                             <!-- Page Numbers -->
                             <li class="page-item active">
-                                <a class="page-link" href="#">1</a>
+                                <a class="page-link" href="dog.html">1</a>
                             </li>
                             <li class="page-item">
-                                <a class="page-link" href="#">2</a>
+                                <a class="page-link" href="cat.html">2</a>
                             </li>
                             <li class="page-item">
-                                <a class="page-link" href="#">3</a>
+                                <a class="page-link" href="pets.html">3</a>
                             </li>
                             <li class="page-item">
-                                <a class="page-link" href="#">4</a>
+                                <a class="page-link" href="petservice.html">4</a>
                             </li>
 
                             <!-- Dots -->
@@ -832,10 +834,20 @@
 
                 <!-- Subscribe -->
                 <div class="col-12 col-md-6 col-lg-3">
-                    <h5 class="fw-bold">For Subscribe,</h5>
-                    <form class="d-flex flex-column">
-                        <input type="email" class="form-control mb-2 subscribe-input" placeholder="Email">
-                        <button type="submit" class="btn btn-light text-primary">Subscribe Now</button>
+                    <h5 class="fw-bold">Subscribe</h5>
+
+                    <form id="subscribeForm" class="d-flex flex-column">
+                        <input type="email" id="subscribeEmail" class="form-control mb-2" placeholder="Enter your email"
+                            required>
+
+                        <button type="submit" class="btn btn-light text-primary">
+                            Subscribe Now
+                        </button>
+
+                        <!-- Success Message -->
+                        <small id="subscribeMessage" class="text-dark p-2 rounded-4 bg-success-subtle mt-2 d-none">
+                            🎉 Successfully Subscribed!
+                        </small>
                     </form>
                 </div>
             </div>

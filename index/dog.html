@@ -49,7 +49,7 @@
                     <span class="input-group-text bg-white border-0 search-box">
                         <i class="bi bi-search"></i>
                     </span>
-                    <input type="text" class="form-control border-0 search-box" placeholder="Search for products">
+                    <input type="text" id="navbarSearch" class="form-control border-0 search-box" placeholder="Search for products">
                 </div>
             </form>
 
@@ -566,7 +566,7 @@
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/dogfood4.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6 class="card-title">Drools Dog Spike Hard Ball</h6>
+                                <h6 class="card-title product-title">Drools Dog Spike Hard Ball</h6>
 
                                 <div class="rating mb-2">
                                     <i class="bi bi-star-fill"></i>
@@ -589,7 +589,7 @@
                         <div class="card product-card h-100 shadow-sm"><img src="../images/dogfood5.png"
                                 class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Chicken and Egg Flavor</h6>
+                                <h6 class="card-title product-title">Chicken and Egg Flavor</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span
@@ -604,7 +604,7 @@
                         <div class="card product-card h-100 shadow-sm"><img src="../images/dogfood6.png"
                                 class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Pedigree Adult Food Vegetarian</h6>
+                                <h6 class="card-title product-title">Pedigree Adult Food Vegetarian</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star"></i><i class="bi bi-star"></i> <span
@@ -621,7 +621,7 @@
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/dogfood7.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6 class="card-title">Canine Creek Real Chicken Gravy</h6>
+                                <h6 class="card-title product-title">Canine Creek Real Chicken Gravy</h6>
 
                                 <div class="rating mb-2">
                                     <i class="bi bi-star-fill"></i>
@@ -644,7 +644,7 @@
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/dogfood8.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Himalaya Digestive Stimulant Digyton Drops</h6>
+                                <h6 class="card-title product-title">Himalaya Digestive Stimulant Digyton Drops</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span
@@ -659,7 +659,7 @@
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/dogfood9.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Pedigree Pro Adult Small Breed</h6>
+                                <h6 class="card-title product-title">Pedigree Pro Adult Small Breed</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star"></i><i class="bi bi-star"></i> <span
@@ -682,16 +682,16 @@
 
                             <!-- Page Numbers -->
                             <li class="page-item active">
-                                <a class="page-link" href="#">1</a>
+                                <a class="page-link" href="dog.html">1</a>
                             </li>
                             <li class="page-item">
-                                <a class="page-link" href="#">2</a>
+                                <a class="page-link" href="cat.html">2</a>
                             </li>
                             <li class="page-item">
-                                <a class="page-link" href="#">3</a>
+                                <a class="page-link" href="pets.html">3</a>
                             </li>
                             <li class="page-item">
-                                <a class="page-link" href="#">4</a>
+                                <a class="page-link" href="petservice.html">4</a>
                             </li>
 
                             <!-- Dots -->
@@ -805,10 +805,20 @@
 
                 <!-- Subscribe -->
                 <div class="col-12 col-md-6 col-lg-3">
-                    <h5 class="fw-bold">For Subscribe,</h5>
-                    <form class="d-flex flex-column">
-                        <input type="email" class="form-control mb-2 subscribe-input" placeholder="Email">
-                        <button type="submit" class="btn btn-light text-primary">Subscribe Now</button>
+                    <h5 class="fw-bold">Subscribe</h5>
+
+                    <form id="subscribeForm" class="d-flex flex-column">
+                        <input type="email" id="subscribeEmail" class="form-control mb-2" placeholder="Enter your email"
+                            required>
+
+                        <button type="submit" class="btn btn-light text-primary">
+                            Subscribe Now
+                        </button>
+
+                        <!-- Success Message -->
+                        <small id="subscribeMessage" class="text-dark p-2 rounded-4 bg-success-subtle mt-2 d-none">
+                            🎉 Successfully Subscribed!
+                        </small>
                     </form>
                 </div>
             </div>

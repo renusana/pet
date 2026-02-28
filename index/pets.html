@@ -48,8 +48,8 @@
                 <div class="input-group">
                     <span class="input-group-text bg-white border-0 search-box">
                         <i class="bi bi-search"></i>
-                    </span>
-                    <input type="text" class="form-control border-0 search-box" placeholder="Search for products">
+                    </span> 
+                    <input type="text" id="navbarSearch" class="form-control border-0 search-box" placeholder="Search for products">
                 </div>
             </form>
 
@@ -506,12 +506,12 @@
                     <i class="bi bi-sort-down"></i> Sort by
                 </button>
                 <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="#">✔ Best sellers</a></li>
-                    <li><a class="dropdown-item" href="#">Relevance</a></li>
-                    <li><a class="dropdown-item" href="#">Price: Low - High</a></li>
-                    <li><a class="dropdown-item" href="#">Price: High - Low</a></li>
-                    <li><a class="dropdown-item" href="#">New Arrivals</a></li>
-                    <li><a class="dropdown-item" href="#">Top Rated</a></li>
+                    <li><a class="dropdown-item sort-option" data-sort="best">✔ Best sellers</a></li>
+                    <li><a class="dropdown-item sort-option" data-sort="relevance">Relevance</a></li>
+                    <li><a class="dropdown-item sort-option" data-sort="low-high">Price: Low - High</a></li>
+                    <li><a class="dropdown-item sort-option" data-sort="high-low">Price: High - Low</a></li>
+                    <li><a class="dropdown-item sort-option" data-sort="new">New Arrivals</a></li>
+                    <li><a class="dropdown-item sort-option" data-sort="top-rated">Top Rated</a></li>
                 </ul>
             </div>
 
@@ -557,13 +557,13 @@
 
             <!-- RIGHT COLUMN - 9 Product Cards -->
             <div class="col-lg-9">
-                <div class="row g-4 mb-3">
+                <div class="row g-4 mb-3" id="productContainer">
                     <!-- CARD START -->
                     <div class="col-md-4">
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/petproduct1.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6 class="card-title">Chipsi Sunshine Hay</h6>
+                                <h6 class="card-title product-title">Chipsi Sunshine Hay</h6>
 
                                 <div class="rating mb-2">
                                     <i class="bi bi-star-fill"></i>
@@ -586,7 +586,7 @@
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/petproduct2.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Chipsi Classic Litter</h6>
+                                <h6 class="card-title product-title">Chipsi Classic Litter</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span
@@ -601,7 +601,7 @@
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/petproduct3.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Trixie Pico Transport Box</h6>
+                                <h6 class="card-title product-title">Trixie Pico Transport Box</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star"></i><i class="bi bi-star"></i> <span
@@ -612,13 +612,13 @@
                         </div>
                     </div>
                 </div>
-                <div class="row g-4 mb-3">
+                <div class="row g-4 mb-3" id="productContainer">
                     <!-- CARD START -->
                     <div class="col-md-4">
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/petproduct4.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6 class="card-title">Vitapol Economic food for Guinea</h6>
+                                <h6 class="card-title product-title">Vitapol Economic food for Guinea</h6>
 
                                 <div class="rating mb-2">
                                     <i class="bi bi-star-fill"></i>
@@ -641,7 +641,7 @@
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/petproduct5.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Vitapol Economic food for Rabbits</h6>
+                                <h6 class="card-title product-title">Vitapol Economic food for Rabbits</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span
@@ -656,7 +656,7 @@
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/petproduct6.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Vitapol Economic food for Cockatiel</h6>
+                                <h6 class="card-title product-title">Vitapol Economic food for Cockatiel</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star"></i><i class="bi bi-star"></i> <span
@@ -667,13 +667,13 @@
                         </div>
                     </div>
                 </div>
-                <div class="row g-4">
+                <div class="row g-4" id="productContainer">
                     <!-- CARD START -->
                     <div class="col-md-4">
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/petproduct7.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6 class="card-title">Vitapol Economic food for Hamster</h6>
+                                <h6 class="card-title product-title">Vitapol Economic food for Hamster</h6>
 
                                 <div class="rating mb-2">
                                     <i class="bi bi-star-fill"></i>
@@ -696,7 +696,7 @@
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/petproduct8.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Cat Food Tuna With Cheese in Gravy</h6>
+                                <h6 class="card-title product-title">Cat Food Tuna With Cheese in Gravy</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span
@@ -711,7 +711,7 @@
                         <div class="card product-card h-100 shadow-sm">
                             <img src="../images/petproduct9.png" class="card-img-top p-3">
                             <div class="card-body">
-                                <h6>Trixie Water Bottle for small pets</h6>
+                                <h6 class="card-title product-title">Trixie Water Bottle for small pets</h6>
                                 <div class="rating mb-2"><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                                         class="bi bi-star"></i><i class="bi bi-star"></i> <span
@@ -734,16 +734,16 @@
 
                             <!-- Page Numbers -->
                             <li class="page-item active">
-                                <a class="page-link" href="#">1</a>
+                                <a class="page-link" href="dog.html">1</a>
                             </li>
                             <li class="page-item">
-                                <a class="page-link" href="#">2</a>
+                                <a class="page-link" href="cat.html">2</a>
                             </li>
                             <li class="page-item">
-                                <a class="page-link" href="#">3</a>
+                                <a class="page-link" href="pets.html">3</a>
                             </li>
                             <li class="page-item">
-                                <a class="page-link" href="#">4</a>
+                                <a class="page-link" href="petservice.html">4</a>
                             </li>
 
                             <!-- Dots -->
@@ -832,10 +832,20 @@
 
                 <!-- Subscribe -->
                 <div class="col-12 col-md-6 col-lg-3">
-                    <h5 class="fw-bold">For Subscribe,</h5>
-                    <form class="d-flex flex-column">
-                        <input type="email" class="form-control mb-2 subscribe-input" placeholder="Email">
-                        <button type="submit" class="btn btn-light text-primary">Subscribe Now</button>
+                    <h5 class="fw-bold">Subscribe</h5>
+
+                    <form id="subscribeForm" class="d-flex flex-column">
+                        <input type="email" id="subscribeEmail" class="form-control mb-2" placeholder="Enter your email"
+                            required>
+
+                        <button type="submit" class="btn btn-light text-primary">
+                            Subscribe Now
+                        </button>
+
+                        <!-- Success Message -->
+                        <small id="subscribeMessage" class="text-dark p-2 rounded-4 bg-success-subtle mt-2 d-none">
+                            🎉 Successfully Subscribed!
+                        </small>
                     </form>
                 </div>
             </div>

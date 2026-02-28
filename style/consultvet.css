@@ -92,15 +92,20 @@
 }
 
 .banner-section {
-    background: url("../images/vetbanner.png") no-repeat center center/cover;
-    height: 450px;
-    position: relative;
+    background: url('../images/vetbanner.png') no-repeat center center;
+    background-size: cover;
+    min-height: 300px;
 }
 
-.banner-content {
-    position: absolute;
-    top: 80px;
-    right: 80px;
-    max-width: 400px;
+@media (min-width: 768px) {
+    .banner-section {
+        min-height: 400px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .banner-section {
+        min-height: 500px;
+    }
 }
 

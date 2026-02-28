@@ -49,7 +49,8 @@
                     <span class="input-group-text bg-white border-0 search-box">
                         <i class="bi bi-search"></i>
                     </span>
-                    <input type="text" class="form-control border-0 search-box" placeholder="Search for products">
+                    <input type="text" id="navbarSearch" class="form-control border-0 search-box"
+                        placeholder="Search for products">
                 </div>
             </form>
 
@@ -415,8 +416,97 @@
 
                 <div class="border rounded p-3 mb-3 d-flex justify-content-between">
                     <span><i class="bi bi-ticket"></i> Bank offers and coupons</span>
-                    <a href="#">Check offers</a>
+                    <a href="#" onclick="toggleOffers(event)">Check offers</a>
                 </div>
+
+                <!-- Hidden Offer Section -->
+                <div id="offerSection" class="border rounded p-3 mb-3" style="display: none;">
+                    <h5>🐾 Veterinary Consultation Offers</h5>
+                    <ul>
+                        <li>💳 20% OFF on Online Vet Consultation (Use Code: PET20)</li>
+                        <li>🏥 Free First Health Check-up for New Users</li>
+                        <li>💰 ₹100 Cashback on Vaccination Booking</li>
+                        <li>🎉 Weekend Special: Buy 1 Consultation, Get 1 Free</li>
+                    </ul>
+                    <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#vetModal">
+                        <i class="bi bi-calendar-check"></i> Book Vet Appointment
+                    </button>
+                    <!-- Vet Appointment Modal -->
+                    <div class="modal fade" id="vetModal" tabindex="-1">
+                        <div class="modal-dialog modal-lg">
+                            <div class="modal-content">
+
+                                <div class="modal-header bg-success-subtle">
+                                    <h5 class="modal-title">
+                                        <i class="bi bi-heart-pulse"></i> Veterinary Consultation Form
+                                    </h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                </div>
+
+                                <div class="modal-body bg-success-subtle">
+                                    <form id="vetForm" class="container">
+
+                                        <!-- Owner Name -->
+                                        <div class="mb-3">
+                                            <label class="form-label">
+                                                <i class="bi bi-person"></i> Owner Name
+                                            </label>
+                                            <input type="text" class="form-control" id="ownerName" required>
+                                            <div class="invalid-feedback">Please enter owner name</div>
+                                        </div>
+
+                                        <!-- Pet Name -->
+                                        <div class="mb-3">
+                                            <label class="form-label">
+                                                <i class="bi bi-emoji-smile"></i> Pet Name
+                                            </label>
+                                            <input type="text" class="form-control" id="petName" required>
+                                            <div class="invalid-feedback">Please enter pet name</div>
+                                        </div>
+
+                                        <!-- Phone -->
+                                        <div class="mb-3">
+                                            <label class="form-label">
+                                                <i class="bi bi-telephone"></i> Phone Number
+                                            </label>
+                                            <input type="tel" class="form-control" id="phone" required
+                                                pattern="[0-9]{10}">
+                                            <div class="invalid-feedback">Enter valid 10 digit phone number</div>
+                                        </div>
+
+                                        <!-- Appointment Date -->
+                                        <div class="mb-3">
+                                            <label class="form-label">
+                                                <i class="bi bi-calendar-date"></i> Appointment Date
+                                            </label>
+                                            <input type="date" class="form-control" id="date" required>
+                                            <div class="invalid-feedback">Select appointment date</div>
+                                        </div>
+
+                                        <!-- Issue -->
+                                        <div class="mb-3">
+                                            <label class="form-label">
+                                                <i class="bi bi-chat-left-text"></i> Describe Issue
+                                            </label>
+                                            <textarea class="form-control" id="issue" rows="3" required></textarea>
+                                            <div class="invalid-feedback">Please describe the issue</div>
+                                        </div>
+
+                                        <div class="text-end">
+                                            <button type="submit" class="btn btn-primary">
+                                                <i class="bi bi-send"></i> Submit Appointment
+                                            </button>
+                                        </div>
+
+                                    </form>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
 
                 <p><i class="bi bi-cash"></i> Currently, cash on delivery is not available.</p>
                 <p><i class="bi bi-truck"></i> Free delivery on orders above ₹599</p>
@@ -698,10 +788,20 @@
 
                 <!-- Subscribe -->
                 <div class="col-12 col-md-6 col-lg-3">
-                    <h5 class="fw-bold">For Subscribe,</h5>
-                    <form class="d-flex flex-column">
-                        <input type="email" class="form-control mb-2 subscribe-input" placeholder="Email">
-                        <button type="submit" class="btn btn-light text-primary">Subscribe Now</button>
+                    <h5 class="fw-bold">Subscribe</h5>
+
+                    <form id="subscribeForm" class="d-flex flex-column">
+                        <input type="email" id="subscribeEmail" class="form-control mb-2" placeholder="Enter your email"
+                            required>
+
+                        <button type="submit" class="btn btn-light text-primary">
+                            Subscribe Now
+                        </button>
+
+                        <!-- Success Message -->
+                        <small id="subscribeMessage" class="text-dark p-2 rounded-4 bg-success-subtle mt-2 d-none">
+                            🎉 Successfully Subscribed!
+                        </small>
                     </form>
                 </div>
             </div>

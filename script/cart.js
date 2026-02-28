@@ -164,3 +164,85 @@ function updateCartCount() {
         }
     }
 }
+
+// Subscribe Functionality
+document.getElementById("subscribeForm").addEventListener("submit", function (e) {
+    e.preventDefault(); // Stop page reload
+
+    let emailInput = document.getElementById("subscribeEmail");
+    let message = document.getElementById("subscribeMessage");
+
+    if (emailInput.value.trim() !== "") {
+        message.classList.remove("d-none"); // Show success
+        emailInput.value = ""; // Clear input
+
+        // Hide message after 3 seconds
+        setTimeout(() => {
+            message.classList.add("d-none");
+        }, 3000);
+    }
+});
+
+
+// Search Functionality
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const searchInput = document.getElementById("navbarSearch");
+    const productCards = document.querySelectorAll(".product-card");
+
+    // Safety check (important for multiple pages)
+    if (!searchInput) return;
+
+    searchInput.addEventListener("keyup", function () {
+
+        let filter = searchInput.value.toLowerCase();
+
+        productCards.forEach(function (card) {
+
+            let titleElement = card.querySelector(".product-title");
+
+            if (!titleElement) return;
+
+            let title = titleElement.innerText.toLowerCase();
+
+            if (title.includes(filter)) {
+                card.parentElement.style.display = "block";
+            } else {
+                card.parentElement.style.display = "none";
+            }
+
+        });
+
+    });
+
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let cartContainer = document.getElementById("cartItems");
+
+    if (cart.length === 0) {
+        cartContainer.innerHTML = "<p>Your cart is empty.</p>";
+    } else {
+        cart.forEach(item => {
+            cartContainer.innerHTML += `
+                <div class="card mb-3 p-3 shadow-sm">
+                    <div class="row align-items-center">
+                        <div class="col-md-3">
+                            <img src="${item.image}" class="img-fluid rounded">
+                        </div>
+                        <div class="col-md-6">
+                            <h5>${item.name}</h5>
+                            <p>Weight: ${item.weight}</p>
+                            <p>Price: ₹${item.price}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        });
+    }
+
+});
+

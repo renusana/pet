@@ -49,7 +49,7 @@
                     <span class="input-group-text bg-white border-0 search-box">
                         <i class="bi bi-search"></i>
                     </span>
-                    <input type="text" class="form-control border-0 search-box" placeholder="Search for products">
+                    <input type="text" id="navbarSearch" class="form-control border-0 search-box" placeholder="Search for products">
                 </div>
             </form>
 
@@ -365,24 +365,32 @@
 
         </div>
     </div>
-    <div class="container mt-4">
+    <div class="container-fluid px-0 mt-4">
 
         <div class="position-relative text-center">
             <!-- Image -->
-            <img src="../images/aboutimg1.png" class="img-fluid w-100 h-50" alt="Overlay Image">
+            <img src="../images/aboutimg1.png" class="img-fluid w-100" alt="Overlay Image">
 
-            <!-- Text overlay -->
-            <div class="position-absolute top-50 start-50 translate-middle bg-dark text-white px-4 py-3">
-                <h1>Our Mission</h1>
-                <p class="fs-5">Every day with every connection, petpalooza passionate associates help bring pet parents
-                    closer to their pets.
+            <!-- Text Overlay -->
+            <div class="position-absolute top-50 start-50 translate-middle 
+                    bg-dark bg-opacity-75 text-white 
+                    p-3 p-md-4 p-lg-5 
+                    w-90 w-md-75 w-lg-50 rounded">
+
+                <h1 class="fs-4 fs-md-2 fs-lg-1">Our Mission</h1>
+
+                <p class="fs-6 fs-md-5 fs-lg-4 mb-0">
+                    Every day with every connection, petpalooza passionate associates
+                    help bring pet parents closer to their pets.
                 </p>
             </div>
         </div>
     </div>
-    <div class="container mt-0 mb-5">
-        <img src="../images/textimg.png" class="img-fluid" alt="text image">
+
+    <div class="container my-4 my-md-5">
+        <img src="../images/textimg.png" class="img-fluid w-100" alt="Text Image">
     </div>
+
 
     <div class="container my-5">
         <div class="row text-center text-white" style="background-color: #1E50D2;">
@@ -490,10 +498,20 @@
 
                 <!-- Subscribe -->
                 <div class="col-12 col-md-6 col-lg-3">
-                    <h5 class="fw-bold">For Subscribe,</h5>
-                    <form class="d-flex flex-column">
-                        <input type="email" class="form-control mb-2 subscribe-input" placeholder="Email">
-                        <button type="submit" class="btn btn-light text-primary">Subscribe Now</button>
+                    <h5 class="fw-bold">Subscribe</h5>
+
+                    <form id="subscribeForm" class="d-flex flex-column">
+                        <input type="email" id="subscribeEmail" class="form-control mb-2" placeholder="Enter your email"
+                            required>
+
+                        <button type="submit" class="btn btn-light text-primary">
+                            Subscribe Now
+                        </button>
+
+                        <!-- Success Message -->
+                        <small id="subscribeMessage" class="text-dark p-2 rounded-4 bg-success-subtle mt-2 d-none">
+                            🎉 Successfully Subscribed!
+                        </small>
                     </form>
                 </div>
             </div>

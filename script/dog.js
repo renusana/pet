@@ -19,23 +19,36 @@ fetch("../data/products.json")
 
         data.forEach(product => {
             container.innerHTML += `
-        <div class="col-md-4 mb-4">
-          <div class="card h-100 shadow-sm">
-            <img src="${product.image}" class="card-img-top p-3">
-            <div class="card-body text-center">
-              <h6>${product.name}</h6>
-              <h5 class="fw-bold">₹ ${product.price}</h5>
-              <span class="badge bg-dark mb-3">${product.weight}</span>
-              <button class="btn btn-primary w-100"
-                onclick="addToCart(${product.id})">
-                Add to Cart
-              </button>
-            </div>
-          </div>
+    <div class="col-md-4 mb-4">
+      <div class="card h-100 shadow-sm">
+        <img src="${product.image}" 
+             class="card-img-top p-3"
+             onclick="handleImageClick(${product.id})"
+             style="cursor:pointer;">
+        <div class="card-body text-center">
+          <h6>${product.name}</h6>
+          <h5 class="fw-bold">₹ ${product.price}</h5>
+          <span class="badge bg-dark mb-3">${product.weight}</span>
+          <button class="btn btn-primary w-100"
+            onclick="addToCart(${product.id})">
+            Add to Cart
+          </button>
         </div>
-      `;
+      </div>
+    </div>
+  `;
         });
+
     });
+
+// Image anchor    
+function handleImageClick(id) {
+
+    if (id === 1) {   // Only first product
+        localStorage.setItem("selectedProductId", id);
+        window.location.href = "orderhistory.html";
+    }
+}
 
 function addToCart(id) {
     fetch("../data/products.json")
@@ -78,3 +91,58 @@ function updateCartCount() {
         }
     }
 }
+
+// Subscribe Functionality
+document.getElementById("subscribeForm").addEventListener("submit", function (e) {
+    e.preventDefault(); // Stop page reload
+
+    let emailInput = document.getElementById("subscribeEmail");
+    let message = document.getElementById("subscribeMessage");
+
+    if (emailInput.value.trim() !== "") {
+        message.classList.remove("d-none"); // Show success
+        emailInput.value = ""; // Clear input
+
+        // Hide message after 3 seconds
+        setTimeout(() => {
+            message.classList.add("d-none");
+        }, 3000);
+    }
+});
+
+// Search Functionality
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const searchInput = document.getElementById("navbarSearch");
+    const productCards = document.querySelectorAll(".product-card");
+
+    // Safety check (important for multiple pages)
+    if (!searchInput) return;
+
+    searchInput.addEventListener("keyup", function () {
+
+        let filter = searchInput.value.toLowerCase();
+
+        productCards.forEach(function (card) {
+
+            let titleElement = card.querySelector(".product-title");
+
+            if (!titleElement) return;
+
+            let title = titleElement.innerText.toLowerCase();
+
+            if (title.includes(filter)) {
+                card.parentElement.style.display = "block";
+            } else {
+                card.parentElement.style.display = "none";
+            }
+
+        });
+
+    });
+
+});
+
+
+
